@@ -1,0 +1,11 @@
+﻿Customer_id,Tariff,Segment,Region
+C101,Residential,Domestic,Bengaluru
+C102,Commercial,Business,Mysuru
+C103,Residential,Domestic,Tiptur
+C104,Industrial,Industry,Bengaluru
+C105,Residential,Domestic,Tumakuru
+C106,Commercial,Business,Mysuru
+C107,Industrial,Industry,Tiptur
+C108,Residential,Domestic,Tumakuru
+C109,Commercial,Business,Bengaluru
+C110,Residential,Domestic,Mysuru

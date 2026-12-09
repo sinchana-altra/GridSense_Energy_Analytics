@@ -1,0 +1,11 @@
+﻿Work_order_id,Asset_id,Scheduled_date,Status
+W101,A101,05-12-2026,Completed
+W102,A102,06-12-2026,Pending
+W103,A103,07-12-2026,In Progress
+W104,A104,08-12-2026,Pending
+W105,A105,09-12-2026,Completed
+W106,A106,10-12-2026,In Progress
+W107,A107,11-12-2026,Pending
+W108,A108,12-12-2026,Completed
+W109,A109,13-12-2026,Pending
+W110,A110,14-12-2026,In Progress

@@ -1,0 +1,11 @@
+﻿asset_id,Region,Capacity,Status
+A101,Bengaluru,500,Active
+A102,Mysuru,350,Active
+A103,Tiptur,200,Active
+A104,Tumakuru,300,Inactive
+A105,Bengaluru,600,Active
+A106,Mysuru,400,Active
+A107,Tiptur,250,Inactive
+A108,Tumakuru,450,Active
+A109,Bengaluru,550,Active
+A110,Mysuru,300,Active
