@@ -32,12 +32,12 @@ app = FastAPI(
 
 # Allow React frontend to communicate with API
 app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://localhost:5173"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+    ,
+    allow_origins=[
+    "http://localhost:3000",
+    "http://localhost:5173",
+    "https://gridsense-energy-analytics.vercel.app"
+],
 
 
 def read_csv_file(file_path):
