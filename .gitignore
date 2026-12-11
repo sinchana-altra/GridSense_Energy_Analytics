@@ -1,0 +1,25 @@
+
+# Project logs
+logs/
+
+
+# Email credentials
+.env
+.env.*
+!.env.example
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+
+# React dependencies and build files
+node_modules/
+dist/
+
+# Logs
+*.log

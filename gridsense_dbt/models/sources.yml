@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: gridsense
+    schema: gridsense_db
+    tables:
+      - name: customers
+      - name: meters
+      - name: substations
+      - name: outages
+      - name: weather
+      - name: maintenance

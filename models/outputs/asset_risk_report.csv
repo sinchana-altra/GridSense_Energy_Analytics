@@ -1,0 +1,11 @@
+asset_id,region,capacity,asset_status,work_order_id,scheduled_date,maintenance_status,risk_score,risk_level
+A101,Bengaluru,500,Active,W101,05-12-2026,Completed,0,Low
+A102,Mysuru,350,Active,W102,06-12-2026,Pending,30,Medium
+A103,Tiptur,200,Active,W103,07-12-2026,In Progress,30,Medium
+A104,Tumakuru,300,Inactive,W104,08-12-2026,Pending,100,High
+A105,Bengaluru,600,Active,W105,09-12-2026,Completed,0,Low
+A106,Mysuru,400,Active,W106,10-12-2026,In Progress,30,Medium
+A107,Tiptur,250,Inactive,W107,11-12-2026,Pending,100,High
+A108,Tumakuru,450,Active,W108,12-12-2026,Completed,0,Low
+A109,Bengaluru,550,Active,W109,13-12-2026,Pending,30,Medium
+A110,Mysuru,300,Active,W110,14-12-2026,In Progress,30,Medium

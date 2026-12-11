@@ -1,0 +1,5 @@
+Region,baseline_forecast_kwh,forecast_method,model_status
+Bengaluru,33.4,Last observed demand baseline,Prototype - insufficient historical data
+Mysuru,16.1,Last observed demand baseline,Prototype - insufficient historical data
+Tiptur,10.5,Last observed demand baseline,Prototype - insufficient historical data
+Tumakuru,12.4,Last observed demand baseline,Prototype - insufficient historical data

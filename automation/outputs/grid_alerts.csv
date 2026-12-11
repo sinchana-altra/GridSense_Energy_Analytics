@@ -1,0 +1,4 @@
+timestamp,alert_type,message,severity,owner,status
+2026-12-10T18:02:40,Asset Risk,High-risk asset: A104 in Tumakuru,High,Grid Operations,Open
+2026-12-10T18:02:40,Asset Risk,High-risk asset: A107 in Tiptur,High,Grid Operations,Open
+2026-12-10T18:02:40,Demand Risk,High demand baseline in Bengaluru,Medium,Grid Operations,Open

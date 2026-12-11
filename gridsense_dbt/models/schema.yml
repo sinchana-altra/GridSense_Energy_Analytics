@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_customers
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_substations
+    columns:
+      - name: asset_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_outages
+    columns:
+      - name: outage_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_maintenance
+    columns:
+      - name: work_order_id
+        tests:
+          - not_null
+          - unique
