@@ -1,91 +1,120 @@
+
 # GridSense – Energy Analytics Platform
 
 ## Project Overview
 
-GridSense is an energy analytics platform designed to monitor electricity consumption, analyze grid performance, identify outages, and support data-driven energy operations.
-
-The project uses smart meter, customer, substation, outage, weather, and maintenance datasets to generate meaningful insights for energy monitoring and operational decision-making.
+GridSense is an Energy Analytics Platform designed to analyze electricity consumption, monitor grid assets, identify operational risks, forecast demand, and generate alerts.
 
 ## Project Objectives
 
 - Analyze electricity consumption patterns.
-- Identify peak-demand periods.
-- Monitor grid outages and maintenance activities.
-- Analyze regional energy usage.
-- Explore forecasting and asset-risk analysis.
-- Present insights through an interactive dashboard.
-
-## Datasets
-
-The project uses six datasets:
-
-1. Meters
-2. Customers
-3. Substations
-4. Outages
-5. Weather
-6. Maintenance
+- Monitor asset and maintenance risks.
+- Forecast electricity demand.
+- Identify grid operational risks.
+- Generate automated alerts.
+- Display insights through an interactive React dashboard.
 
 ## Technology Stack
 
-- **Programming:** Python
-- **Database:** SQL
-- **Data Analysis:** Pandas, Excel
-- **Data Transformation:** dbt
-- **Workflow Orchestration:** Apache Airflow
-- **Streaming:** Apache Kafka
-- **Backend:** FastAPI
-- **Frontend:** React
-- **Version Control:** Git and GitHub
+| Component | Technology |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Database Queries | SQL |
+| Data Visualization | React |
+| Frontend | React, Vite |
+| Backend | FastAPI |
+| API Testing | FastAPI Swagger |
+| Workflow Automation | Apache Airflow |
+| Testing | Pytest |
+| CI Pipeline | GitHub Actions |
+| Deployment | Vercel, Render |
 
 ## Project Structure
 
 ```text
 GridSense_project/
+├── Backend/
+├── Frontend/
+├── automation/
 ├── data/
 │   ├── raw_data/
-│   ├── cleaned_data/
-│   ├── bronze/
 │   └── silver/
 ├── Documentation/
+├── gridsense_dbt/
+├── kafka/
 ├── models/
 ├── notebooks/
 ├── python_scripts/
+├── Reports/
 ├── sql/
-├── gridsense_dbt/
-├── airflow/
-├── kafka/
-├── automation/
-├── backend/
-├── frontend/
 ├── tests/
+├── .github/
 └── README.md
 ```
 
-## Project Deliverables
+## Main Features
 
-The project aims to include:
+1. Data cleaning and quality validation.
+2. Electricity consumption analysis.
+3. Peak demand analysis.
+4. Asset risk assessment.
+5. Demand forecasting prototype.
+6. Automated grid alerts.
+7. REST API integration.
+8. Interactive React dashboard.
+9. Automated testing and CI pipeline.
 
-- Data ingestion and processing
-- SQL analytics and data modeling
-- Data-quality validation
-- dbt transformations
-- Airflow workflows
-- Kafka streaming
-- Forecasting and risk analysis
-- Automated alerts
-- FastAPI backend
-- React dashboard
-- Docker and CI/CD
-- Cloud deployment
-- Documentation and final presentation
+## API Endpoints
 
-## Project Status
+| Endpoint | Purpose |
+|---|---|
+| `/` | API welcome message |
+| `/health` | Health check |
+| `/api/alerts` | Retrieve alerts |
+| `/api/asset-risk` | Retrieve asset risk |
+| `/api/demand-forecast` | Retrieve demand forecast |
+| `/api/summary` | Project summary |
 
-Development in progress.
+## Live Deployment
 
-## Author
+**Frontend:**  
+https://gridsense-energy-analytics.vercel.app/
+
+**Backend:**  
+https://gridsense-backend-v156.onrender.com
+
+**API Documentation:**  
+https://gridsense-backend-v156.onrender.com/docs
+
+## Testing
+
+Run data quality tests:
+
+```bash
+python -m pytest tests/test_data_quality.py -v
+```
+
+## Running the Backend Locally
+
+```bash
+uvicorn Backend.main:app --reload
+```
+
+## Running the Frontend Locally
+
+```bash
+cd Frontend
+npm install
+npm run dev
+```
+
+## Project Author
 
 Sinchana HR
 
-**Project:** GridSense – Energy Analytics Platform
+Electronics and Communication Engineering
+
+## Project Status
+
+Core prototype and deployment completed.
